@@ -1,0 +1,18 @@
+posts: list[dict] =[
+    {
+        "id":1,
+        "author":"zobayer-hosen",
+        "title":"FastAPI is Awesome",
+        "content":"This framework is really easy to use and super fast.",
+        "date_posted":"April 20,2025",
+        
+    },
+    {
+        "id":2,
+        "author":"ibrahim",
+        "title":"Python is Great for web development",
+        "content":"python is a great language for web development, and FastApi makes it even better",
+        "data_posted":"April 21,2025",
+
+    },
+]
